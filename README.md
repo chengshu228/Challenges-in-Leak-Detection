@@ -2,7 +2,7 @@
 
 **8 张 Excel 表，按学习方法索引 179 篇同行评议文献。** 如果想判断两篇论文的检测精度能否直接比较，可以先核对任务、传感器、数据来源与噪声条件，再看模型指标。
 
-[综述与主要发现](https://chengshu228.github.io/papers/review/) · [论文 DOI](https://doi.org/10.1061/JPSEA2/PSENG-2298) · [下载全部表格](https://github.com/chengshu228/Challenges-in-Leak-Detection/archive/refs/heads/main.zip)
+[综述与主要发现](https://chengshu228.github.io/papers/review/) · [论文 DOI](https://doi.org/10.1061/JPSEA2/PSENG-2298) · [下载全部表格](https://github.com/chengshu228/Challenges-in-Leak-Detection/archive/refs/heads/main.zip) · [English guide](#english-guide) · [Review and findings](https://chengshu228.github.io/en/papers/review/)
 
 *Supplementary tables for AI-based leak detection in water distribution systems. Choose a method below, then compare sensing conditions and evaluation metrics across studies.*
 
@@ -28,3 +28,13 @@
 ## 引用 · Citation
 
 **Cheng, S.**, & Louati, M. (in press). AI-based leak detection in water distribution systems: A review of challenges and future directions. Journal of Pipeline Systems Engineering and Practice. [DOI 10.1061/JPSEA2/PSENG-2298](https://doi.org/10.1061/JPSEA2/PSENG-2298) · [中文研究介绍](https://chengshu228.github.io/papers/review/)
+
+## English guide
+
+The eight Excel workbooks accompany a review of 179 peer-reviewed studies. To compare two pressure-based detectors, start with [S4 for CNNs](Table%20S4.%20CNN.xlsx) or [S5 for recurrent models](Table%20S5.%20RNN.xlsx).
+
+1. Match the `Task` and `Sensor` fields. Locating a leak and detecting its presence answer different questions.
+2. Compare `Data`, `Case Study` and `Noise Level/SNR` before reading `Model Metrics`. Check `Note` for qualifications.
+3. For transfer between networks, open [S8](Table%20S8.%20Transfer%20Learning.xlsx) and identify the source and target domains.
+
+Cite the review above and identify the table you used. The review count refers to unique studies. Workbook rows can represent multiple settings from one study. Raw pressure and flow traces are outside this archive.
